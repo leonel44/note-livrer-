@@ -1,0 +1,6 @@
+{
+  "name": "Classement & Notation de Livres",
+  "description": "Application de notation de livres via Google Forms, calcul des scores et classements mensuels dans Google Sheets, graphiques de tendances, partage entre amis et notifications par email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
